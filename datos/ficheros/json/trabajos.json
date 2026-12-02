@@ -11,6 +11,7 @@
     "matricula" : "1111BBB"
   },
   "fechaInicio" : "2025-11-01",
+  "fechaFin" : "2026-11-06",
   "horas" : 24
 }, {
   "tipo" : "Mecanico",
